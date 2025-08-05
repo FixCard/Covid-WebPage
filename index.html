@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="hu" data-theme="light">
+<head>
+    <!--cím és stílus betöltése -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COVID-19 Ismertető</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <header>
+        <!-- Téma váltó gomb, főcím és alcím -->
+        <button id="themeToggle">🌙</button>
+        <h1>COVID-19: Amit tudnia kell idén ősszel (2025)</h1>
+        <p>Valós tények, közösségi támogatás, megelőzés a jövőért</p>
+    </header>
+
+    <main>
+        <!-- Tartalom sectionokba téve: Információk, long COVID, vakcinák, tévhitek stb... -->
+
+        <section>
+            <h2 onclick="toggleParagraph(this)">Miért fontos még mindig a COVID-19?</h2>
+            <div class="content">
+                <p>
+                    Bár a világjárvány legsúlyosabb időszaka már mögöttünk van, a <b>COVID-19</b> továbbra sem tűnt el. 
+                    <br>
+                    Sokan tapasztalhattuk, hogy most már elsősorban a veszélyeztetett csoportokat – <b>időseket, krónikus betegségekben szenvedőket, várandósokat</b> – érinti leginkább, de kisebb hullámokban továbbra is jelen van a társadalomban. 
+                    <br>
+                    Az <b>új vírusvariánsok</b> időről időre új kihívásokat hoznak, ezért a megelőzés és az egészségmegőrzés most is kiemelten fontos.
+                </p>
+                <h3>
+                    A legfrissebb adatok szerint:
+                </h3>
+                <p>
+                    A COVID-19 továbbra is a vírusos légúti fertőzések egyik vezető halálozási oka, megelőzve az influenzát és az RSV-t.
+                    Az oltással <b>jelentősen csökkenthető</b> a betegség terjedése és a kórházi kezelések száma.
+                    <br>
+                    A fertőzöttek jelentős része enyhe tünetekkel átvészeli a fertőzést, de a súlyos szövődmények kockázata különösen bizonyos csoportoknál továbbra is fennáll.
+
+                </p>
+                <img src="images/picture3.jpg" alt="Covid megelőzés">
+            </div>
+        </section>
+
+        <section>
+            <h2 onclick="toggleParagraph(this)">Long COVID – Amit tudnia kell</h2>
+            <div class="content">
+                <p>
+                    A "long COVID" – vagy post-COVID szindróma – olyan tünetegyüttes, amely a fertőzést követően akár hónapokig is megmaradhat, sőt, új panaszok is jelentkezhetnek. Nemzetközi tanulmányok alapján a fertőzésen átesettek közel 42%-a (!) számol be három hónapnál tovább tartó tünetekről.
+                    <br><br>
+                    <h4>Ide tartozhat:</h4>
+                    <ul>
+                        <li>tartós fáradtság, levertség</li>
+                        <li>nehézlégzés, köhögés</li>
+                        <li>alvászavarok</li>
+                        <li>koncentrációs és memóriazavarok</li>
+                        <li>szorongás, depresszió</li>
+                        <li>szív- vagy keringési panaszok</li>
+                    </ul>
+                    <br><br>
+                    A tudomány mai állása szerint a long COVID elleni legjobb védekezés a megelőzés – azaz a fertőzés, illetve a súlyosabb betegséglefolyás elkerülése, melyben a védőoltásnak meghatározó szerepe van
+                    ([tudományos igazolás: doi:10.1186/s12889-024-19264-5]).
+                </p>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/38965510/" target="_blank">Tudományos hivatkozás</a>
+                <br>
+                <img src="images/picture1.jpg" alt="Long COVID">
+            </div>
+        </section>
+
+        <section>
+            <h2 onclick="toggleParagraph(this)">A védőoltások működnek és biztonságosak</h2>
+            <div class="content">
+                <p>
+                    A védőoltás elsősorban a <b>súlyos</b>, kórházi kezelést igénylő és <b>halálos</b> kimenetelű eseteket akadályozza meg, továbbá <b>jelentősen</b> mérsékli a long COVID kockázatát is.
+                    <br> 
+                    Bár előfordulhat, hogy egyesek az oltás ellenére is elkapják a COVID-ot, ezekben az esetekben is <b>enyhébb</b> a betegség lefolyása.
+                    <br>
+                    Egy 99 millió főn végzett nemzetközi vizsgálat eredményei szerint a súlyos oltási mellékhatások rendkívül <b>ritkák</b>, miközben az oltás előnyei messze meghaladják az esetleges kockázatokat 
+                    (lásd: PubMed 38350768).
+                </p>
+                <a href="https://pubmed.ncbi.nlm.nih.gov/38350768/" target="_blank">Tudományos hivatkozás</a>
+                <br>
+                <p>
+                    Az emlékeztető (booster) oltások tovább <b>növelik</b> a védettséget, főleg azok körében, akik utoljára több mint <b>6-12</b> hónapja kaptak védőoltást.
+                </p>
+                <img src="images/picture2.jpg" alt="Oltás hatása">
+            </div>
+        </section>
+
+        <section>
+            <h2 onclick="toggleParagraph(this)">Félretájékoztatás – a bizalom egyik legnagyobb ellensége</h2>
+            <div class="content">
+                <p>
+                    Az interneten és a közösségi médiában gyorsan terjednek <b>megalapozatlan</b>, sőt <b>veszélyes</b> tévhitek, álhírek és konteók.
+                    <br> 
+                    Ezek nemcsak megzavarják az eligazodást, de csökkentik a lakosság bizalmát, <b>veszélybe</b> sodorhatják a közösség legérzékenyebb tagjait is.
+                    <br><br> 
+                    Különösen fontos, hogy mindenki <b>megbízható</b>, tudományosan megalapozott forrásból tájékozódjon!
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2 onclick="toggleParagraph(this)">Mit tehet Ön idén ősszel?</h2>
+            <div class="content">
+                <p>
+                    Kérdezzen orvosától, gyógyszerészétől az aktuális vakcinákról – különösen, ha <b>Ön</b> vagy <b>családtagjai</b> a kockázati csoportba tartoznak.
+                    <br> 
+                    Támogassa családját, közösségét a tudatos, felelős döntésekben.
+                    <br><br>
+                    Osszon meg <b>hiteles</b>, tudományosan megalapozott információkat.
+                    <br><br>
+                    Ne hagyja szó nélkül a tévedéseket – segítsen azoknak, akik bizonytalanok.
+                    <br><br>
+                    Védje meg magát, szeretteit és a közösségét – tájékozódjon felelősen, válassza a tudományt!
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2 onclick="toggleParagraph(this)">A COVID–19 elleni védőoltásokkal kapcsolatos tények és tévhitek</h2>
+            <div class="content">
+                <p>
+                    <table>
+                    <tr>
+                        <th>TÉVHITEK</th>
+                        <th>TÉNYEK</th>
+                    </tr>
+                    <tr>
+                        <td data-label="TÉVHITEK">A COVID–19 vakcinák nem biztonságosak.</td>
+                        <td data-label="TÉNYEK">
+                        Minden vakcinát – így a COVID–19 elleni vakcinákat is – szigorú biztonságossági és hatékonysági vizsgálatoknak vetnek alá.
+                        2022 márciusáig az Európai Unióban több mint 866 millió adag COVID–19 elleni vakcinát adtak be.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td data-label="TÉVHITEK">A COVID–19 vakcinák nem hatékonyak.</td>
+                        <td data-label="TÉNYEK">
+                        Az EU-ban engedélyezett COVID–19 vakcinák rendkívül hatékonyak a súlyos megbetegedések, a kórházi kezelések és a halálesetek megelőzésében.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td data-label="TÉVHITEK">A COVID–19 vakcinák veszélyes összetevőket tartalmaznak.</td>
+                        <td data-label="TÉNYEK">
+                        A vakcinák összetevői között olyan anyagok is megtalálhatók, amelyek más élelmiszerekben is jelen vannak – például zsírok, cukrok és sók.
+                        Nem tartalmaznak tartósítószereket, szöveteket, antibiotikumokat, élelmiszerfehérjéket, gyógyszereket, latexet vagy fémeket.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td data-label="TÉVHITEK">A COVID–19 vakcinák különböző variánsok kialakulását okozzák.</td>
+                        <td data-label="TÉNYEK">
+                        A COVID–19 elleni vakcinák nem okozzák új variánsok kialakulását. Épp ellenkezőleg: segítenek megakadályozni a vírus terjedését és mutációját.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td data-label="TÉVHITEK">A COVID–19 vakcinák mikrocsipeket tartalmaznak.</td>
+                        <td data-label="TÉNYEK">
+                        A vakcinák nem tartalmaznak mikrocsipeket. Céljuk a betegségek elleni védelem, nem pedig a személyek nyomon követése.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td data-label="TÉVHITEK">A COVID–19 vakcinák megváltoztatják az ember DNS-ét.</td>
+                        <td data-label="TÉNYEK">
+                        A vakcinák utasításokat adnak a sejteknek, amelyek így képesek védekezni a COVID–19 vírus ellen.
+                        Az immunválasz kialakulása után a szervezet lebontja és eltávolítja a vakcina összetevőit.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td data-label="TÉVHITEK">A COVID–19 vakcinák hatással vannak a termékenységre.</td>
+                        <td data-label="TÉNYEK">
+                        Nincs tudományos bizonyíték arra, hogy bármely vakcina, beleértve a COVID–19 elleni vakcinákat is, termékenységi problémát okozna nőkben vagy férfiakban.
+                        </td>
+                    </tr>
+                    </table>
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2 onclick="toggleParagraph(this)">Videó: COVID-19 megelőzése</h2>
+            <div class="content">
+                <video controls width="100%">
+                    <source src="video/video.mp4" type="video/mp4">
+                    A böngésző nem támogatja a videó lejátszást.
+                </video>
+            </div>
+        </section>
+
+        <section>
+            <h2>Visszajelző űrlap</h2>
+            <!-- Visszajelző űrlap -->
+            <form id="feedbackForm" onsubmit="return handleSubmit(event)">
+                <label for="name">Név:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Visszajelzés:</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit">Küldés</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <!-- Footer -->
+        <p>Beadandó Házi munka – 2025</p>
+    </footer>
+
+        <!-- Javascript betöltése -->
+    <script src="script.js"></script>
+    
+</body>
+</html>
